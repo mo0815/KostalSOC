@@ -1,4 +1,4 @@
-# KostalSOC
+# KostalSOC in Victron 
 
 
 This script is built for measurement purposes to display the State of Charge (SOC) of a KOSTAL inverter as a "Fuel" tank level (e.g., in Victron Venus OS).

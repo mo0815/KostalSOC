@@ -31,6 +31,9 @@ python3 /data/KostalSOC/kostal_soc_tank.py >/dev/null 2>&1 &
 
 Disclaimer & License
 
-• No Affiliation: I am not affiliated with, sponsored by, or paid by Victron Energy, KOSTAL, or any other mentioned manufacturers. All product names, logos, and brands are property of their respective owners.
+• No Affiliation: I am not affiliated with, sponsored by, or paid by Victron Energy, KOSTAL, or any other mentioned manufacturers. 
+All product names, logos, and brands are property of their respective owners.
+
 • Private Use Only: This project is intended strictly for private, personal, and non-commercial use.
+
 • No Commercial Resale: Selling, redistributing for profit, or using this project (or parts of it) for commercial purposes is strictly prohibited.
